@@ -1,2 +1,2 @@
-# tesbihsmp_web
+# tesbihsmptr
 Tesbih SMP Resmî Web Sitesi
